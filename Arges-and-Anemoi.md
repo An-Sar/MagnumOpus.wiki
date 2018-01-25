@@ -3,3 +3,5 @@ These are special fluids that can be crafted through the PrimalCore cauldron. Ea
 Arges will project the player downward, while Anemoi will move the player upward.
 
 Sneaking will reverse the direction of the players flow.
+
+![](https://i.imgur.com/WahVXnV.png)
